@@ -1,0 +1,1595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+
+
+        <meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="e4J51rKaJ5fh7EsBRpc0_dIvFD5nexyhL6HEXePrmvM" /> 
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MF5NLFQ');</script>
+<!-- End Google Tag Manager -->
+ 
+              <link href="https://www.ibtindia.com/assets/css/bootstrap.min.css" rel="stylesheet" defer>
+              <link href="https://www.ibtindia.com/assets/css/custom.css" rel="stylesheet" defer>
+              <link href="https://www.ibtindia.com/assets/css/style.css" rel="stylesheet" defer>
+              <link href="https://www.ibtindia.com/assets/css/owl.carousel.min.css" rel="stylesheet" defer>
+              <link href="https://www.ibtindia.com/assets/css/owl.theme.default.min.css" rel="stylesheet" defer>
+              <link href="https://www.ibtindia.com/assets/css/responsive.css" rel="stylesheet" defer>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" >
+      <script src="https://www.ibtindia.com/assets/js/pdfobject.js"></script>
+      <link href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,500,500i,700,700i,900,900i" rel="stylesheet">
+      <script src="https://www.ibtindia.com/assets/js/jquery.min.js">
+        
+      </script>
+              <script src="https://www.ibtindia.com/assets/js/bootstrap.min.js"  Defer ></script>
+              <script src="https://www.ibtindia.com/assets/js/owl.carousel.js"  Defer ></script>
+              <script src="https://www.ibtindia.com/assets/js/jquery.parallax-1.1.3.js"  Defer ></script>
+              <script src="https://www.ibtindia.com/assets/js/jquery.localscroll-1.2.7-min.js"  Defer ></script>
+              <script src="https://www.ibtindia.com/assets/js/paralax.js"  Defer ></script>
+              <script src="https://www.ibtindia.com/assets/js/main.js"  Defer ></script>
+              <script src="https://www.ibtindia.com/assets/js/Util.js"  Defer ></script>
+            <script>BASE_URL = "https://www.ibtindia.com/";</script>
+      <link rel="shortcut icon" href="https://www.ibtindia.com/assets/upload/setting/favicon/1542090193.png" type="image/vnd.microsoft.icon" />
+              <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-42392262-1"></script>
+        <script>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'UA-42392262-1');
+        </script>
+      
+          </head>
+    <!-- <body oncontextmenu="return false;"> -->
+      <body>
+<!-- body start here -->
+
+  <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MF5NLFQ"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+        <style type="text/css">
+          @media(max-width:576px){
+            .enq-form{width: 500px} 
+          }
+          /*------------- Form ---------------*/
+          .enq-form {
+            position: fixed;
+            z-index: 9999;
+            width: 280px;
+            background: #FFF;
+            left: -285px;
+            top: 62%;
+            transition: all .8s cubic-bezier(0.43, 1.07, 0.66, 1.15) .2s;
+            box-shadow: 0 2px 2px 0 rgba(0,0,0,0.14), 0 1px 5px 0 rgba(0,0,0,0.12), 0 3px 1px -2px rgba(0,0,0,0.2);
+            transform: translateY(-50%);
+            cursor: pointer;
+          }
+
+          .enq-form.formslidup{
+            left: 0;
+          }
+
+          .formrotate{
+            transform: rotate(90deg);
+            position: absolute;
+            z-index: 555;
+            right: -135px;
+            top: 88px;
+            width: 80%;
+          }
+          .enq-form .user-icon {
+            position: absolute;
+            top: -40px;
+            right: -140px;
+            display: block;
+            width: 50px;
+            height: 50px;
+            margin: 20px auto 15px;
+            border-radius: 100%;
+            background: #353E91;
+            text-align: center;
+            line-height: 50px;
+            font-size: 24px;
+            color: #fff;
+            box-shadow: 0px 2px 4px 0px #00000094;
+          }
+          .enq-form .title {
+            background: #353E91;
+            padding: 7px 10px 10px 20px !important;
+            color: #fff !important;
+            border-radius: 10px 10px 0 0;
+            font-size: 20px !important;
+            margin: 0;
+          }
+          .enq-form p.messageenqform {
+            position: relative;
+            color: #000;
+            font-size: 16px;
+            padding-left: 12px;
+            font-weight: 600;
+            margin: 10px 5px;
+            padding-bottom: 8px;
+          }
+          .enq-form p.messageenqform::before{
+            content: "";
+            position: absolute;
+            height: 3px;
+            width: 60px;
+            background: #353e91;
+            bottom: 0px;
+            border-radius: 5px;
+            left: 15px;
+          }
+          .enq-form button {
+            display: block;
+            margin: 12px auto;
+            height: 54px;
+            width: 54px;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all .4s ease;
+            color: #fff !important;
+            border: none;
+            background: #353e91;
+            font-size: 22px;
+            margin-bottom: 0;
+            outline: none;
+          }
+          .enq-form select{
+            -webkit-appearance: none;
+            appearance: none;
+            background:#fff;
+          } 
+          .enq-form button:hover {
+            background: #FF1A7D;
+            box-shadow: 1px 1px 3px #000;
+          }
+          .enq-form .group{ 
+            position:relative; 
+            margin-bottom:7px; 
+          }
+          .enq-form form{
+            width: 96%;
+            margin:10px auto;
+            padding: 8px;
+            box-sizing: border-box;
+          }
+          .enq-form input, .enq-form select{
+            font-size: 14px;
+            padding: 10px 10px 10px 5px;
+            display: block;
+            width: 100%;
+            border: none;
+            box-sizing: border-box;
+            border-bottom: 1px solid #757575b0;
+          }
+          .enq-form input:focus, .enq-form select:focus{ outline:none;border-bottom: none;}
+          .enq-form input:focus ~ label, .enq-form select:focus ~ label{
+            display: none !important;
+          }
+          .enq-form input:valid ~ label, .enq-form select:valid ~ label{
+            display: none !important;
+          }
+          .enq-form label{
+            color: #999;
+            font-size: 14px;
+            font-weight: normal;
+            position: absolute;
+            pointer-events: none;
+            left: 5px;
+            top: 10px;
+            transition: 0.2s ease all;
+            -moz-transition: 0.2s ease all;
+            -webkit-transition: 0.2s ease all;
+            letter-spacing: 1px;
+          }
+          .enq-form .bar{ position:relative; display:block; width: 100%; }
+          .enq-form .bar:before, .enq-form  .bar:after {
+            content:'';
+            height:2px; 
+            width:0;
+            bottom:1px; 
+            position:absolute;
+            background:#5264AE; 
+            transition:0.2s ease all; 
+            -moz-transition:0.2s ease all; 
+            -webkit-transition:0.2s ease all;
+          }
+          .enq-form .bar:before {
+            left:50%;
+          }
+          .enq-form .bar:after {
+            right:50%; 
+          }
+          .enq-form input:focus ~ .bar:before, .enq-form input:focus ~ .bar:after {
+            width:50%;
+          }
+          .enq-form select:focus ~ .bar:before, .enq-form select:focus ~ .bar:after {
+            width:50%;
+          }
+          .enq-form .highlight {
+            position:absolute;
+            height:60%; 
+            width:100px; 
+            top:25%; 
+            left:0;
+            pointer-events:none;
+            opacity:0.5;
+          }
+          .enq-form input:focus ~ .highlight {
+            -webkit-animation:inputHighlighter 0.3s ease;
+            -moz-animation:inputHighlighter 0.3s ease;
+            animation:inputHighlighter 0.3s ease;
+          }
+          .enq-form select:focus ~ .highlight {
+            -webkit-animation:inputHighlighter 0.3s ease;
+            -moz-animation:inputHighlighter 0.3s ease;
+            animation:inputHighlighter 0.3s ease;
+          }
+
+          @-webkit-keyframes inputHighlighter {
+            from { background:#5264AE; }
+            to  { width:0; background:transparent; }
+          }
+          @-moz-keyframes inputHighlighter {
+            from { background:#5264AE; }
+            to  { width:0; background:transparent; }
+          }
+          @keyframes inputHighlighter {
+            from { background:#5264AE; }
+            to  { width:0; background:transparent; }
+          }
+          .quickenquery_mobile{display: none;}
+          @media screen and (max-width: 768px){
+            .enq-form{
+              left: 0;
+              bottom: -600px;
+              top: inherit;
+              left: 5px;
+              width: 210px;
+            }
+
+            .formrotate{
+              transform: rotate(0deg);
+              position: absolute;
+              z-index: 555;
+              right: inherit;
+              top: -45px;
+              width: 100%;
+            }
+            .enq-form p.messageenqform br{display: none;}
+            .enq-form:hover{left: 10px;}
+            .formslidup{bottom: -200px;}
+            .enq-form .bar:before, .enq-form .bar:after{background: #FF1A7D;}
+            .enq-form .title{background: #FF1A7D;font-size:18px !important;
+              padding: 10px 0px 10px 15px !important;
+            }
+            .enq-form .user-icon{background: #FF1A7D;
+              right: -120px !important;
+              top: -35px;
+              width: 40px;
+              height: 40px;
+              line-height: 40px;
+            }
+            .enq-form p.messageenqform::before{background: #FF1A7D;}
+            .enq-form button{background: #FF1A7D;}
+            .enq-form button:hover{background: #353e91;}
+          }
+
+        </style>
+        <div class="container">
+          <div class="row">
+           <div class="mainformenquiry">
+             <div class="formoverlay"></div>
+              <div class="enq-form">
+              <div class="formrotate">
+                <p class="title">Quick Enquiry</p>
+                <label class="user-icon">
+                  <i class="fa fa-envelope" aria-hidden="true"></i>
+                </label> 
+              </div>
+              <p class="messageenqform">
+                Book Counsling Session With <br> Our Experts 
+              </p>
+              <form action="" method="post" id="studentEnqMaster" name="studentEnqMaster">
+                <input type="hidden" name="pageurl" value="https://www.ibtindia.com/assets/upload/pdfs/weeklyschedule">
+                <div class="group">
+                  <input name="master_student_name" type="text" required>
+                  <span class="highlight"></span>
+                  <span class="bar"></span>
+                  <label>Name</label>
+                </div>  
+                <div class="group">      
+                  <input name="master_student_mobile" type="text" required maxlength="10" oninput="this.value=this.value.replace(/[^0-9]/g,'');">  
+                  <span class="highlight"></span>
+                  <span class="bar"></span>
+                  <label>Put 10 Digit Mobile Number</label>
+                </div>
+                <div class="group">      
+                  <select name="master_student_course" required>
+                    <option value="" > Select Course </option>
+                                          <option value="1" >Bank Exams</option>
+                                          <option value="2" >SSC Exams</option>
+                                          <option value="3" >Railways Exams</option>
+                                          <option value="4" >Insurance Exams</option>
+                                          <option value="5" >All Competition Exams</option>
+                                          <option value="6" >Defence Exams</option>
+                                          <option value="7" >Punjab Patwari Exam</option>
+                                          <option value="8" >Punjab State Exams</option>
+                                          <option value="9" >HSSC & Haryana State Exams</option>
+                                          <option value="10" >RBI Grade B & Assistant Exam</option>
+                                          <option value="11" >CET Exam</option>
+                                          <option value="12" >CTET & State TET's</option>
+                      
+                  </select>
+                  <span class="highlight"></span>
+                  <span class="bar"></span>
+                  <!-- <label>Select Course</label> -->
+                </div>
+                <div class="group">      
+                  <select name="master_student_state" required>
+                    <option value=""> Select State </option>
+                                          <option value="59" >Andhra Pradesh</option>
+                                          <option value="29" >Assam</option>
+                                          <option value="30" >Bihar</option>
+                                          <option value="31" >Chandigarh -UT</option>
+                                          <option value="57" >Chhattisgarh</option>
+                                          <option value="56" >Delhi</option>
+                                          <option value="33" >Gujarat</option>
+                                          <option value="34" >Haryana</option>
+                                          <option value="35" >Himachal Pradesh</option>
+                                          <option value="36" >Jammu and Kashmir</option>
+                                          <option value="37" >Jharkhand</option>
+                                          <option value="58" >Karnataka</option>
+                                          <option value="39" >Kerala</option>
+                                          <option value="40" >Madhya Pradesh</option>
+                                          <option value="41" >Maharashtra</option>
+                                          <option value="46" >Odisha</option>
+                                          <option value="47" >Punjab</option>
+                                          <option value="48" >Rajasthan</option>
+                                          <option value="50" >Tamil Nadu</option>
+                                          <option value="51" >Telangana</option>
+                                          <option value="53" >Uttar Pradesh</option>
+                                          <option value="54" >Uttarakhand</option>
+                                          <option value="55" >West Bengal</option>
+                      
+                  </select>
+                  <span class="highlight"></span>
+                  <span class="bar"></span>
+                  <!-- <label>Select State</label> -->
+                </div>
+                <div class="group">      
+                  <select name="master_student_center" required>
+                    <option value="">Select Center</option>
+                  </select>
+                  <span class="highlight"></span>
+                  <span class="bar"></span>
+                </div>
+                <button type="submit">
+                  <i class="fa fa-arrow-right" id="submitbtnid"></i>
+                  <i class="fa fa-spinner" id="subtbtneng" style="display: none;"></i>
+                </button>
+                <div id="masterEnqMsg"></div>
+              </form>
+            </div>
+           </div>
+          </div>
+        </div>
+        <div class="quickenquery_mobile">
+          <span><a href="https://www.ibtindia.com/students-enquiry">Quick Enquiry</a></span>
+        </div>
+                        <!-- download app -->
+<div class="mobile-fixbar">
+<!-- // download app // -->
+<div class="mobile-navbar-main">
+    <div class="container">
+    <div class="mobile_nav">
+
+    <div class="col-xs-2 mobile_nav-left">
+    <div class="navbar-header1">
+            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar"></span> <span class="icon-bar"></span> <span class="icon-bar"></span> </button>
+          </div>
+       
+    </div>
+    
+    <div class="col-xs-7 text-center">
+     <a class="mobile_nav-logo" href="https://www.ibtindia.com/"><img src="https://www.ibtindia.com/assets/images/ibtmob.png" alt="ibt logo">
+      <!-- <img src="" alt="ibt logo"> -->
+     </a>
+    </div>
+    <div class="col-xs-3 mobile_nav-right">
+    <div class="navbar-header2">
+          <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1one" aria-expanded="false"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar"></span> <span class="icon-bar"></span> <span class="icon-bar"></span> </button>
+          </div>
+    
+    </div>
+    <div class="row">
+      
+      <div class="col-xs-6 left" style="left:18px !important;"><figure><a style="color:black" href="tel:9696960029"><img src="https://www.ibtindia.com/assets/images/mobilemenu.png" alt="contact number">9696960029</a></figure></div>
+    <div class="col-xs-6 right"><figure><a rel="nofollow" href="https://play.google.com/store/apps/details?id=com.mme.app" target="_blank"><img src="https://www.ibtindia.com/assets/images/mobilemenu2.png" alt="download icon">Download App's</a></figure></div>
+    </div>
+   
+</div>
+    
+                  
+              <nav class="navbar navbar-default1">
+               <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                 
+                 <ul class="nav navbar-nav">
+                                            <li class="dropdown"> <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false"> <!--<img src="</a>?php echo base_url('assets/images/lock.png'); ?>">--> Login <span class="caret"></span></a>
+                            <ul class="dropdown-menu">
+                                                              <li><a href="https://www.makemyexam.in/">Student Login</a></li>
+                                                              <li><a href="http://erp1.ibtindia.com">New ERP Login</a></li>
+                                                              <li><a href="http://smartclass.ibtindia.com">Smart Class Login</a></li>
+                                                          
+                            </ul>
+                          </li>
+                                                  <li><a href="https://www.ibtindia.com/students-support">Student Support</span></a></li>
+                                              <li><a href="https://www.ibtindia.com/branches-list">Center Locator</span></a></li>
+                                              <li><a href="https://www.ibtindia.com/class-assignment">Answer Key</span></a></li>
+                                              <li><a href="https://www.ibtindia.com/ibt-careers">Career</span></a></li>
+                                              <li><a href="https://www.ibtindia.com/selection">Selections</span></a></li>
+                                              <li><a href="https://www.ibtindia.com/contactus">Contact Us</span></a></li>
+                                      
+                  </ul>   
+
+
+
+                  
+                </div>
+                <!-- /.navbar-collapse --> 
+              </nav>
+
+      
+    
+    
+    
+    
+    
+      <nav class="navbar navbar-default"> 
+        <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1one">
+
+          <ul class="nav navbar-nav navbar-right">
+            <li><a href="https://www.ibtindia.com/index.html"><i class="fa fa-home" aria-hidden="true"></i></a></li>
+
+                                   <li class="dropdown"> <a href="#" class="dropdown-toggle" data-toggle="dropdown" aria-expanded="false">  About <span class="caret"></span></a>
+                        <ul class="dropdown-menu ">
+                                                      <li><a href="https://www.ibtindia.com/ibt-profile.html">IBT Profile</a></li>
+                                                      <li><a href="https://www.ibtindia.com/mission-and-vision">Mission and Vision</a></li>
+                                                      <li><a href="https://www.ibtindia.com/directors-profile.html">Director's Profile</a></li>
+                                                      <li><a href="https://www.ibtindia.com/media-and-events">Media And Events</a></li>
+                                                      
+                        </ul>
+                      </li>
+                                          <li class="dropdown"> <a href="#" class="dropdown-toggle" data-toggle="dropdown" aria-expanded="false">  Courses <span class="caret"></span></a>
+                        <ul class="dropdown-menu multi-column columns-2">
+                                                      <li><a href="https://www.ibtindia.com/courses/banking">Bank</a></li>
+                                                      <li><a href="https://www.ibtindia.com/courses/ssc">SSC</a></li>
+                                                      <li><a href="https://www.ibtindia.com/courses/insurance">Insurance</a></li>
+                                                      <li><a href="https://www.ibtindia.com/courses/cat">CAT</a></li>
+                                                      <li><a href="https://www.ibtindia.com/courses/crt">CRT</a></li>
+                                                      <li><a href="https://www.ibtindia.com/courses/teaching">Teaching</a></li>
+                                                      <li><a href="https://www.ibtindia.com/courses/railways.html">Railways</a></li>
+                                                      
+                        </ul>
+                      </li>
+                                          <li><a href="https://www.ibtindia.com/students-enquiry">Student Enquiry</span></a></li>
+                                <li><a href="https://www.ibtindia.com/education-franchise-in-india">Franchise Enq.</span></a></li>
+                                <li><a href="https://www.ibtindia.com/downloads/weekly-schedule">Weekly Schedule</span></a></li>
+                                <li><a href="https://www.ibtindia.com/ssc-cgl-notification-exam-date">SSC CGL</span></a></li>
+                                <li><a href="https://www.ibtindia.com/delhi-police-coaching">Delhi Police</span></a></li>
+          
+            <li><a href="#" class="button-click"><i class="fa fa-search" aria-hidden="true"></i></a>
+            <div class="search-wrap">
+            <form action="" method="get">
+            <input name="" type="text" placeholder="Search">
+            <button><img src="https://www.ibtindia.com/assets/images/search-icon.png" alt="enter"></button>
+            <i class="fa fa-times search-click" aria-hidden="true"></i>
+
+            </form>
+            </div>
+            </li>
+            <li class="dropdown"><a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Download App's <span class="caret"></span></a>
+            <ul class="dropdown-menu">
+                  <li><a href="#">Android</a></li>
+                  <li><a href="#">ios</a></li>
+                 </ul>
+            </li>
+          </ul>
+
+        </div>
+        <!-- /.navbar-collapse --> 
+      </nav>
+    </div>
+  </div>  
+
+
+<style>
+.fixed-callout img{
+    width: 24px;
+}
+
+@media only screen and (max-width: 576px) {
+  .fixed-callout .what-col img{width: 35px!important;
+    padding: 2px 0 5px !important;}
+  .fixed-callout .hidcall img{width:42px!important;padding:10px!important;}
+  .fixed-callout{padding:0px 3px!important;}
+}
+</style>
+
+
+ </div>
+
+
+        <header>
+          
+<style type="text/css">
+  
+  header .navbar-main .navbar-brand img{
+    width: 100px;
+  }
+
+@media screen and (min-width: 768px) {
+  header .navbar-main .navbar-right li.dropdown{margin-left:10px;}
+  header .navbar-main .navbar-right li.dropdown1{margin-left: 20px;position: relative;}
+  header .navbar-main .navbar-right li.dropdown1:before{content:"";position: absolute;
+  left: -10px;top: 12px;height: 20px;width: 1px;background: #ddd;}
+  header .navbar-main .navbar-right li a.dropdown-toggle{display:contents;line-height:3.5
+  !important;}  
+  header .navbar-main .navbar-right li a.dropdown-toggle img{width: 15px;margin-left: 5px;
+  margin-top: -2px;}
+  header .navbar-nav>li{padding-left: 5px;}
+}
+</style>
+<!-- dont remove uper css code -->
+
+ <div class="headtopmain">
+    <div class="container left">
+      <div class="col-xs-12 col-sm-7">
+        <nav class="navbar navbar-default"> 
+          <!-- Brand and toggle get grouped for better mobile display -->
+          <div class="navbar-header">
+            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar"></span> <span class="icon-bar"></span> <span class="icon-bar"></span> </button>
+          </div>
+          <!-- Collect the nav links, forms, and other content for toggling -->
+          <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+            <ul class="nav navbar-nav">
+                            				<li class="dropdown"> <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false"> <!-- <img src="https://www.ibtindia.com/assets/images/lock.png" alt="icon"> --> Login <span class="caret"></span></a>
+				                <ul class="dropdown-menu">
+				                  				                  	<li><a rel="nofollow" href="https://www.makemyexam.in/" target="_blank">Student Login</a></li>
+				                  				                  	<li><a rel="nofollow" href="http://erp1.ibtindia.com" target="_blank">New ERP Login</a></li>
+				                  				                  	<li><a rel="nofollow" href="http://smartclass.ibtindia.com" target="_blank">Smart Class Login</a></li>
+				                  					                  
+				                </ul>
+			                </li>
+              			              				<li><a rel="nofollow" href="https://www.ibtindia.com/students-support" target="">Student Support</span></a></li>
+              	              				<li><a rel="nofollow" href="https://www.ibtindia.com/branches-list" target="">Center Locator</span></a></li>
+              	              				<li><a rel="nofollow" href="https://www.ibtindia.com/class-assignment" target="_blank">Answer Key</span></a></li>
+              	              				<li><a rel="nofollow" href="https://www.ibtindia.com/ibt-careers" target="">Career</span></a></li>
+              	              				<li><a rel="nofollow" href="https://www.ibtindia.com/selection" target="">Selections</span></a></li>
+              	              				<li><a rel="nofollow" href="https://www.ibtindia.com/contactus" target="">Contact Us</span></a></li>
+              	              		
+              </ul>
+            </li>
+            </ul>
+          </div>
+          <!-- /.navbar-collapse --> 
+          
+        </nav>
+      </div>
+      <div class="col-xs-12 col-sm-5 topright text-right">
+      	<span>
+            <a rel="nofollow" href="tel:9696960029"><i class="fa fa-phone" aria-hidden="true"></i> : 9696960029          </a>
+        </span>
+        <span>
+          <a rel="nofollow" href="mailto:headoffice@ibtindia.com" target="_blank"><i class="fa fa-envelope-o" aria-hidden="true"></i> : headoffice@ibtindia.com          </a>
+        </span>
+      								<span><a rel="nofollow" href="https://www.facebook.com/ibtindia/"><i class="fa fa-facebook" aria-hidden="true"></i></a></span>
+								
+									<span><a rel="nofollow" href="https://twitter.com/makemyexam?lang=en"><i class="fa fa-twitter" aria-hidden="true"></i></a></span>
+								
+									<span><a rel="nofollow" href="zcvg"><i class="fa fa-pinterest" aria-hidden="true"></i></a></span>
+								
+									<span><a rel="nofollow" href="xcbxvb"><i class="fa fa-google-plus" aria-hidden="true"></i></a></span>
+								
+									<span><a rel="nofollow" href="https://in.linkedin.com/"><i class="fa fa-linkedin" aria-hidden="true"></i></a></span>
+								
+		      </div>
+    </div>
+  </div>
+  <div class="navbar-main">
+    <div class="container">
+      <nav class="navbar navbar-default"> 
+        <!-- Brand and toggle get grouped for better mobile display -->
+        <div class="navbar-header">
+          <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1one" aria-expanded="false"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar"></span> <span class="icon-bar"></span> <span class="icon-bar"></span> </button>
+          <a rel="nofollow" class="navbar-brand" href="https://www.ibtindia.com/">
+            <img src="https://www.ibtindia.com/assets/images/logo.svg" alt="ibt logo"></a>
+        </div>
+
+          <!-- <a rel="nofollow" class="navbar-brand" href=""><img src="" alt="ibt logo"></a> </div> -->
+        
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1one">
+          <ul class="nav navbar-nav navbar-right">
+            <li><a rel="nofollow" href="https://www.ibtindia.com/"><i class="fa fa-home" aria-hidden="true"></i></a></li>
+
+  			                           <li class="dropdown"> <a href="#" class="dropdown-toggle" data-toggle="dropdown" aria-expanded="false">  About <span class="caret"></span></a>
+				                <ul class="dropdown-menu ">
+				                  				                  	<li><a rel="nofollow" href="https://www.ibtindia.com/ibt-profile.html" target="">IBT Profile</a></li>
+				                  				                  	<li><a rel="nofollow" href="https://www.ibtindia.com/mission-and-vision" target="">Mission and Vision</a></li>
+				                  				                  	<li><a rel="nofollow" href="https://www.ibtindia.com/directors-profile.html" target="">Director's Profile</a></li>
+				                  				                  	<li><a rel="nofollow" href="https://www.ibtindia.com/media-and-events" target="">Media And Events</a></li>
+				                  					                  
+				                </ul>
+			                </li>
+              			                      <li class="dropdown"> <a href="#" class="dropdown-toggle" data-toggle="dropdown" aria-expanded="false">  Courses <span class="caret"></span></a>
+				                <ul class="dropdown-menu multi-column columns-2">
+				                  				                  	<li><a rel="nofollow" href="https://www.ibtindia.com/courses/banking" target="">Bank</a></li>
+				                  				                  	<li><a rel="nofollow" href="https://www.ibtindia.com/courses/ssc" target="">SSC</a></li>
+				                  				                  	<li><a rel="nofollow" href="https://www.ibtindia.com/courses/insurance" target="">Insurance</a></li>
+				                  				                  	<li><a rel="nofollow" href="https://www.ibtindia.com/courses/cat" target="_blank">CAT</a></li>
+				                  				                  	<li><a rel="nofollow" href="https://www.ibtindia.com/courses/crt" target="">CRT</a></li>
+				                  				                  	<li><a rel="nofollow" href="https://www.ibtindia.com/courses/teaching" target="">Teaching</a></li>
+				                  				                  	<li><a rel="nofollow" href="https://www.ibtindia.com/courses/railways.html" target="">Railways</a></li>
+				                  					                  
+				                </ul>
+			                </li>
+              			                        
+              				<li><a rel="nofollow" href="https://www.ibtindia.com/students-enquiry" target="">
+                            	
+							             Student Enquiry                          
+                        </a>
+                                          
+                  </li>
+                                  
+              				<li><a rel="nofollow" href="https://www.ibtindia.com/education-franchise-in-india" target="">
+                            	
+							             Franchise Enq.                          
+                        </a>
+                                          
+                  </li>
+                                  
+              				<li><a rel="nofollow" href="https://www.ibtindia.com/downloads/weekly-schedule" target="">
+                            	
+							             Weekly Schedule                          
+                        </a>
+                                          
+                  </li>
+                                  
+              				<li><a rel="nofollow" href="https://www.ibtindia.com/ssc-cgl-notification-exam-date" target="_blank">
+                            	
+							             SSC CGL                          
+                        </a>
+                         
+                             <span class="new_test"></span>
+                             <span class="ripple"></span>
+                             <span class="ripple"></span>
+                             <span class="ripple"></span>       
+                                          
+                  </li>
+                                  
+              				<li><a rel="nofollow" href="https://www.ibtindia.com/delhi-police-coaching" target="_blank">
+                            	
+							             Delhi Police                          
+                        </a>
+                         
+                             <span class="new_test"></span>
+                             <span class="ripple"></span>
+                             <span class="ripple"></span>
+                             <span class="ripple"></span>       
+                                          
+                  </li>
+          
+            <li><a href="#" class="button-click"><i class="fa fa-search" aria-hidden="true"></i></a>
+            <div class="search-wrap">
+            <form action="https://www.ibtindia.com/search" method="get">
+            <input name="search_content" type="text" placeholder="Search" required>
+            <button><img src="https://www.ibtindia.com/assets/images/search-icon.png" alt="enter"></button>
+            <i class="fa fa-times search-click" aria-hidden="true"></i>
+            </form>
+            </div>
+            </li>
+
+            <li class="dropdown1">
+              <a rel="nofollow" href="https://play.google.com/store/apps/details?id=com.mme.app&hl=en" target="_blank" class="dropdown-toggle">
+                <span>Download App</span>
+               <img src="https://www.ibtindia.com/assets/images/downicon.png" width="15px;" alt="download icon">
+             </a>
+            </li> 
+
+          </ul>
+        </div>
+        <!-- /.navbar-collapse --> 
+        
+      </nav>
+    </div>
+  </div>
+
+
+
+         </header>
+                
+<link rel="stylesheet" type="text/css" href="https://www.makemyexam.in/web_assets/css/main.min.css">
+<link rel="stylesheet" type="text/css" href="https://www.makemyexam.in/web_assets/css/ibt_main.css"> 
+
+<style>
+
+@media screen and (max-width: 768px){
+.enq-form {
+     bottom: -584px;
+}
+
+.formslidup {
+    bottom: -200px !important;
+}
+}
+
+.main-header-i .Navbar {
+    background-color: #fff;
+    padding: 16px 0 0;
+    color: #000
+}
+
+.main-header-i .Navbar__Link {
+    padding-left: 25px;
+    text-align: center
+}
+
+.main-header-i .Navbar__Items {
+    display: -webkit-box;
+    height: 65px
+}
+
+.section-padding-custom {
+    padding-top: 320px;
+    padding-bottom: 30px
+}
+
+.main-header-i .Navbar__Items--right {
+    float: right
+}
+
+.main-header-i .Navbar__Link-toggle {
+    display: none
+}
+
+.main-header-i .Navbar__Link-brand {
+    padding: 0
+}
+
+.main-header-i .form-group {
+    margin-bottom: 0
+}
+
+.upload-video-content {
+    padding: 46px 15px 0;
+    background-color: #38a9ff;
+    border-radius: 5px;
+    text-align: center
+}
+
+.test-series-ques-no-box {
+    height: 284px;
+    overflow: scroll
+}
+
+header {
+    background: #fff;
+    box-shadow: 5px -5px 5px 10px rgba(0, 0, 0, .05)
+}
+
+.padding-15-right-left {
+    padding: 0 15px 3px 15px
+}
+
+.custom-modal-content-video {
+    width: 1200px!important;
+    margin-left: -57%!important
+}
+
+.border-radius-10.box-shadow .normal {
+    margin-left: 25px
+}
+
+.heading a:hover {
+    color: #fff
+}
+    
+    
+
+.desk-header-icon-img {
+    width: 25px;
+    margin: 0 auto
+}
+    
+    
+    
+    
+    
+    
+ @font-face {
+            font-family: protoand;
+            src: url(https://www.ibtindia.com/assets/images/404/fonts/Prototype.ttf)
+        }
+
+        body {
+            background-color: white
+        }
+
+
+        h2 {
+            color: #fff;
+            text-align: center;
+            font-weight: 400;
+
+        }
+
+        .anchor-a {
+            color: #fff;
+            text-align: center
+        }       
+        
+        .anchor-a-bottom {
+           
+            text-align: center
+        }
+
+        .footer-bottom-custom {
+            position: relative
+        }
+
+        .fourOFour-bg {
+            background-image: url(https://www.ibtindia.com/assets/images/404/02.png);
+            background-size: cover;
+            background-repeat: no-repeat;
+            width: 100%;
+            height: 100%
+        }
+
+        .practise-content {
+            height: 10vh;
+            text-align: center;
+            margin-bottom: 2%;
+            margin-top: 2%;
+            margin-left: 1%
+        }
+
+        .text-center {
+            text-align: center
+        }
+
+        .text-margin-top {
+            margin-top: 20%;
+            text-align: center;
+            font-family: protoand;
+            margin-right: 3%;
+            font-size: initial;
+
+        }
+
+        .text-margin-bottom {
+            margin-top: 20%;
+            text-align: center;
+           
+            margin-right: 3%;
+            font-size: initial;
+            color: #6c6e7d;
+
+        }
+
+        .icons3 {
+            width: 45%
+        }
+
+        nav.second-nav {
+            background: #0091ff00 !important;
+            padding-bottom: 0px !important;
+        }
+
+        .desk-header-icon-img-404 {
+            width: 50px;
+        } 
+        .desk-header-icon-img-404-bottom {
+            width: 100px;
+        }
+
+        .main-header-i .Navbar__Items-404 {
+            display: -webkit-box;
+            height: 140px;
+            margin: 0% 33%;
+        }
+
+.main-header-i .Navbar__Items-404-bottom {
+            display: -webkit-box;
+               height: 140px;
+                margin: 0% 35%;
+        }
+
+
+.desk-header-icon-img-404-bottom {
+            width: 72px;
+        }
+        
+        @media only screen and (max-width:760px) {
+
+            .anchor-a {
+                color: #fff;
+                text-align: center
+            }
+
+            .footer-bottom-custom {
+                position: relative
+            }
+
+            .fourOFour-bg {
+                background-image: url(https://www.ibtindia.com/assets/images/404/02.png);
+                background-size: cover;
+                background-repeat: no-repeat;
+            }
+
+            .practise-content {
+               
+                text-align: center;
+                margin-bottom: 2%;
+                margin-top: 2%;
+                margin-left: 1%
+            }
+
+            .practise-content {
+    height: 5vh;
+}
+
+            input,
+            p,
+            select {
+                font-size: 0.5rem
+            }
+
+            .icons5 {
+                width: 15%;
+            }
+
+            .text-center {
+                text-align: center
+            }
+
+            .text-margin-top {
+                margin-top: 20%;
+                text-align: center;
+                font-family: protoand;
+                margin-right: 20%
+            }
+
+            .text-margin-bottom {
+                margin-top: 20%;
+                text-align: center;
+                margin-right: 20%;
+                color: #6c6e7d;
+            }
+
+            .icons3 {
+                width: 45%
+            }
+
+            nav.second-nav {
+                background: #0091ff00 !important;
+                padding-bottom: 0px !important;
+            }
+
+            .main-header-i .Navbar__Items-404 {
+                display: -webkit-box;
+                height: 140px;
+                  margin: 0% 5%;
+            }
+            
+.main-header-i .Navbar__Items-404-bottom {
+            display: -webkit-box;
+            height:200px;
+           margin: 0% 2%;
+        }
+
+         .h3, h3 {
+       font-size: 1.45rem;
+}   
+            h2 {
+    color: #fff;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+}
+
+/*icon_center css*/
+
+.main-header-i .Navbar__Link{
+    padding:0!important;
+}
+
+
+@media screen and (max-width: 767px){
+
+.medianavbar{
+    width: 100%!important;
+    display: flex!important;
+    margin:0!important;
+}
+
+.medianavchild{
+    width:20%!important;
+    float: left!important;
+    margin: 0!important;
+}
+
+.desk-header-icon-img-404{
+    margin: auto!important;
+}
+
+
+.mvmain{
+     width: 100%!important;
+    display: flex!important;
+    margin:0!important;
+}
+
+.mvchild{
+    width:33.3%!important;
+    float: left!important;
+    margin: 0!important;
+}
+
+.medmauto{
+    margin: auto!important;
+    text-align:center!important; 
+}
+
+}
+
+
+@media screen and (min-width: 768px){
+
+
+
+.medianavbar{
+    padding: 10px 0!important;
+    width: 38%!important;
+    display: flex!important;
+    margin:0 auto!important;
+}
+
+.medianavchild{
+    width:20%!important;
+    float: left!important;
+    margin: 0!important;
+}
+
+.desk-header-icon-img-404{
+    margin: auto!important;
+}
+
+
+.mvmain{
+     width: 100%!important;
+    display: flex!important;
+    margin:0!important;
+}
+
+.mvchild{
+    width:33.3%!important;
+    float: left!important;
+    margin: 0!important;
+}
+
+.medmauto{
+    margin: auto!important;
+    text-align:center!important; 
+}
+
+}
+
+
+@media screen and (min-width: 768px){
+.mvmain{
+   width: 40%!important;
+   display: flex!important;
+   margin:0 auto!important;
+}
+
+}
+
+
+.main-header-i .Navbar{
+    background-color:transparent!important;
+}
+
+
+}
+
+
+
+/*end*/
+
+
+         
+
+</style>
+   
+    <div class="fourOFour-bg">
+
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 col-xs-2  col-sm-4 ">
+
+                </div>
+                <div class="col-md-4 col-xs-7  col-sm-4 ">
+                    <a href="https://www.ibtindia.com/"><img src="https://www.ibtindia.com/assets/images/404/03.png" height="85%"></a>
+                </div>
+                <div class="col-md-4">
+
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-2 col-xs-2  col-sm-2 ">
+
+                </div>
+                <div class="col-md-8 col-xs-12  col-sm-12   ml-3 ">
+                    <h2 class="mx-auto">Oops this page is not available.</h2>
+                    <h2 class="mx-auto">Don't worry, you can click below to learn </h2>
+                </div>
+                <div class="col-md-1 col-xs-1  col-sm-1 ">
+
+                </div>
+            </div>
+
+
+        </div>
+        <div class="main-header-i">
+            <div class="padding-15-right-left">
+                <div class="Navbar" style="background-color: #f7f7f700;">
+                    <div class="row">
+                        <div class="clearfix"></div>
+                        <div class="col-md-12 col-12">
+                            <div class="Navbar__Items-404 Navbar__Items-404--right medianavbar">
+
+                                <div class="Navbar__Link margin-right-15 font-size medianavchild">
+                                    <a href="https://www.makemyexam.in/current-affairs" class="anchor-a" target="_blank">
+                                        <div class="desk-header-icon-img-404"><img src="https://www.ibtindia.com/assets/images/404/12.png" class="icons5 ">
+                                            <div class="text-margin-top"> Current Affairs</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="Navbar__Link margin-right-15 font-size medianavchild">
+                                    <a href="https://www.makemyexam.in/daily-quiz" class="anchor-a" target="_blank">
+                                        <div class="desk-header-icon-img-404"><img src="https://www.ibtindia.com/assets/images/404/13.png" class="icons5 ">
+                                            <div class="text-margin-top"> Daily Quizzes</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="Navbar__Link margin-right-15 font-size medianavchild">
+                                    <a href="https://www.makemyexam.in/job-notifications" class="anchor-a" target="_blank">
+                                        <div class="desk-header-icon-img-404"><img src="https://www.ibtindia.com/assets/images/404/14.png" class="icons5 ">
+                                            <div class="text-margin-top"> Exam Alerts</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="Navbar__Link margin-right-15 font-size medianavchild">
+                                    <a href="https://www.youtube.com/channel/UC5lXzvmRu5wgxf__max4Yfg" class="anchor-a" target="_blank">
+                                        <div class="desk-header-icon-img-404"><img src="https://www.ibtindia.com/assets/images/404/15.png" class="icons5 ">
+                                            <div class="text-margin-top"> Video Lectures</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="Navbar__Link margin-right-15 font-size medianavchild">
+                                    <a href="https://www.makemyexam.in/exam-prep/test-series/ibps-po-1-1-2" class="anchor-a" target="_blank">
+                                        <div class="desk-header-icon-img-404"><img src="https://www.ibtindia.com/assets/images/404/16.png" class="icons5 ">
+                                            <div class="text-margin-top"> Free Tests</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container" style="">
+        <div class="row ml-4">
+            <div class="col-md-2 col-xs-2  col-sm-2  ">
+
+            </div>
+            <div class="col-md-8 col-xs-12  col-sm-12   practise-content">
+                <h3 class="mt-3 mx-auto">Or you can practice on the go with our </h3><br>
+            </div>
+
+        </div>
+        <div class="main-header-i">
+            <div class="padding-15-right-left">
+                <div class="Navbar">
+                    <div class="row">
+                        <div class="clearfix"></div>
+                        <div class="col-md-12 col-12">
+                            <div class="Navbar__Items-404-bottom Navbar__Items-404--right-bottom mvmain">
+
+                                <div class="Navbar__Link margin-right-15 font-size mvchild">
+                                    <a href="https://www.makemyexam.in/exam-prep/video-course/ibps-clerk-2-1-7" class="anchor-a-bottom" target="_blank">
+                                        <div class="desk-header-icon-img-404-bottom medmauto"><img src="https://www.ibtindia.com/assets/images/404/04.png" class="icons5 ">
+                                            <div class="text-margin-bottom">Video Courses</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="Navbar__Link margin-right-15 font-size mvchild">
+                                    <a href="https://www.makemyexam.in/exam-prep/test-series/ibps-po-1-1-2" class="anchor-a-bottom" target="_blank">
+                                        <div class="desk-header-icon-img-404-bottom medmauto"><img src="https://www.ibtindia.com/assets/images/404/05.png" class="icons5 ">
+                                            <div class="text-margin-bottom">Test Seriess</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="Navbar__Link margin-right-15 font-size mvchild">
+                                    <a href="https://www.makemyexam.in/exam-prep/books/ibps-po-5-1-2" class="anchor-a-bottom" target="_blank">
+                                        <div class="desk-header-icon-img-404-bottom medmauto"><img src="https://www.ibtindia.com/assets/images/404/06.png" class="icons5 ">
+                                            <div class="text-margin-bottom"> Course Material</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+          <section id="important1">
+  <div class="container center">
+    <h2>important exams</h2>
+    <div class="box">
+      <ul>
+                          <li><a href="https://www.ibtindia.com/ssc-cgl-notification-exam-date" target="_blank" >SSC CGL</a></li>
+                  <li><a href="https://www.ibtindia.com/ssc-cgl-books-for-exam-preparation" target="_blank" >SSC CGL Books</a></li>
+                  <li><a href="https://www.ibtindia.com/blog/ibps-rrb-2025-notification-out" target="" >IBPS RRB 2025</a></li>
+                  <li><a href="https://www.ibtindia.com/best-books-for-bank-exams" target="_blank" >Bank Exam Books</a></li>
+                  <li><a href="https://www.ibtindia.com/delhi-police-coaching" target="_blank" >Delhi Police Constable</a></li>
+              </ul>
+    </div>
+  </div>
+
+
+  <div class="container center">
+    <h2>top searches</h2>
+    <div class="box">
+      <ul>
+                  <li><a href="https://www.ibtindia.com/coaching-institute-franchise" target="_blank">Coaching Franchise</a></li>
+                  <li><a href="https://www.ssccoachingchandigarh.in/" target="_blank">SSC Coaching</a></li>
+                  <li><a href="https://www.ibtindia.com/bank-coaching-in-uttam-nagar" target="_blank">Bank Coaching</a></li>
+                  <li><a href="https://www.ibtindia.com/education-franchise-in-india" target="">Education Franhise</a></li>
+                  <li><a href="https://www.ibtindia.com/blog/punjab-and-sind-bank-so-notification-2025" target="">PSB SCO 2025</a></li>
+             </ul>
+    </div>
+  </div>
+  <div class="container center">
+    <h2>quick links</h2>
+    <div class="col-xs-12 col-sm-3 padding-0">
+    <div class="box1">
+      <h3>Corporate Office</h3>
+      <p>1st Floor, C-1,2 ,Opp. V3S Mall ,Next to Mahraja Hotel & ICICI Bank, Near Nirman Vihar Metro station, Laxmi Nagar, Delhi- 110092</p>
+    </div>
+  </div>
+  <div class="col-xs-12 col-sm-3 padding-0">
+    <div class="box1 boxunknwon">
+      <h3>Head office</h3>
+      <p>Punjab Air Tower, SCO-116, Puda Pocket 2, Opp. Bus Stand Gate No.3, Jalandhar-144001</p>
+    </div>
+
+    </div>
+    <div class="col-xs-12 col-sm-6 padding-0">
+    <div class="box3">
+      <ul>
+                  <li><a href="https://www.ibtindia.com/ssc-coaching-in-delhi" target="">SSC Coaching in Delhi</a></li>
+                  <li><a href="https://www.ibtindia.com/bank-coaching-in-delhi" target="_blank">Bank Coaching in Delhi</a></li>
+                  <li><a href="https://www.ibtindia.com/best-afcat-coaching-in-chandigarh" target="">AFCAT Coaching in Chandigarh</a></li>
+              </ul>
+    </div>
+    </div>
+<!-- Facebook API -->
+  </div>
+</section>
+<footer>
+  <div class="container">
+    <div class="col-xs-12 col-sm-6 left">© 2025 IBT India | <a rel="nofollow" href="https://www.ibtindia.com/privacy-policy"> Privacy Policy </a> | <!-- <a rel="nofollow"href=""> Customer Checkout Flow</a> | <a rel="nofollow" href=""> Refund Policy </a> | --> <a rel="nofollow" href="https://www.ibtindia.com/terms-conditions"> Terms & Conditions </a></div>
+    <div class="col-xs-12 col-sm-6 right">
+      <p id="subscriberSuccess">Subscribe Now 
+        <span>
+          <input class="inputs" id="subscription_id" placeholder="Enter your E-mail/Mob No. for Govt. Job Alert " type="text">
+          <button type="button" id="subscription" class="inputs">Go</button>
+          <span id="error_msg"></span>
+        </span>
+        </p>
+    </div>
+  </div>
+</footer>
+
+
+<script type="text/javascript">
+$('#subscription').on('click', function(){
+
+  var subscriber=$('#subscription_id').val(); 
+  var formData = {'subscriber':subscriber}
+  var data = {'acid':'subscribe', 'formData':JSON.stringify(formData)}
+  AjaxRequest.startAjaxRequest(data, BASE_URL+'public/ajax').done(function(response){
+    if (response.flag==1) {
+        $('#subscriberSuccess').html(response.message);
+    } else {
+        $('#error_msg').html(response.message);
+    }
+    
+  });
+    
+});  
+
+
+
+$('.toppopupClose').on('click', function(){
+  $('.notification').hide();
+});
+
+$('.closeBottomPopup').on('click', function(){
+  $('.bottom_popup').hide();
+});
+   
+</script>
+
+<!--Start of Tawk.to Script-->
+
+
+
+        <script>
+          $(document).ready(function() {
+            var owl = $('.owl-carousel');
+            owl.owlCarousel({
+              margin:17,
+              nav: true,
+              navText: ["", ""],
+              loop: true,
+              autoplay:true,
+              autoplayTimeout:5000,
+              autoplayHoverPause:false,
+              responsive: {
+                0: {
+                  items: 1
+                },
+                600: {
+                  items:1
+                },
+                1000: {
+                  items:3
+                }
+              }
+            })
+            owl.on('mousewheel', '.owl-stage', function (e) { if (e.deltaY>0) { owl.trigger('next.owl'); } else { owl.trigger('prev.owl'); } e.preventDefault(); });
+          })
+        </script> 
+        <script>
+          $(window).scroll(function()
+            { var scroll = $(window).scrollTop(); if (scroll >= 250)
+              { $(".navbar-main").addClass("darkHeader"); } 
+              else { $(".navbar-main").removeClass("darkHeader"); } });
+            </script> 
+            <script type="text/javascript">
+              $(document).ready(function() {
+                $('#Selections').parallax("100%", 0.3);
+              })
+            </script> 
+            <script>
+              $(".button-click").click(function(){
+                $(".search-wrap").addClass("display-block");
+              });
+              $(".search-click").click(function(){
+                $(".search-wrap").removeClass("display-block");
+              });
+              $(document).ready(function(){
+                $(".handle").click(function(){
+                  $(".quickenquery_des").css("left","0px");
+                  $(".quickenquery_des").css("transition","all ease-in-out 0.4s");
+                  $(".quickenquery_des").toggleClass("form_offset");
+                });
+              });
+            </script>
+            <script>
+              $(".navbar-header2").click(function(){
+                $("#bs-example-navbar-collapse-1").removeClass("in");
+              });
+
+              $(".navbar-header1").click(function(){
+                $("#bs-example-navbar-collapse-1one").removeClass("in");
+              });
+
+              $(".close-tabe1").click(function(){
+                $("#bs-example-navbar-collapse-1").removeClass("in");
+              });
+            </script>
+            <script>
+              if($(window).width()<=1199){
+              }else{
+                $(document).ready(function(){
+                  $(".dropdown").hover(            
+                    function() {
+                      $('.dropdown-menu', this).stop( true, true ).slideDown("fast");
+                      $(this).toggleClass('open');        
+                    },
+                    function() {
+                      $('.dropdown-menu', this).stop( true, true ).slideUp("fast");
+                      $(this).toggleClass('open');       
+                    }
+                    );
+                });
+              }
+            </script>
+            <script type="text/javascript">
+              $('select[name="master_student_state"]').on('change', function(){
+                var formData = {'state-id':$(this).val()}
+                var data = {'acid':'get_center_by_state', 'formData':JSON.stringify(formData)}
+                $('select[name="master_student_center"]').html('<option>Please wait...</option>');
+                $('#ajaxCenterDetail').hide();
+                AjaxRequest.startAjaxRequest(data, BASE_URL+'public/ajax').done(function(response){
+                  var option = '<option value="">Select Center</option>';
+                  $(response.center).each(function(k,v){
+                    option +='<option value="'+v.id+'">'+v.center_name+'</option>';
+                  });
+                  $('select[name="master_student_center"]').html(option);
+                });
+              }); 
+            </script>
+            <script type="text/javascript">
+              $("#studentEnqMaster").submit(function(e) {
+                $("#submitbtnid").hide();
+                $("#subtbtneng").show();
+                var formData = $('form[name="studentEnqMaster"]').serializeObject();
+                var data = {'acid':'master-student-enquiry', 'formData':JSON.stringify(formData)}
+                AjaxRequest.startAjaxRequest(data, BASE_URL+'public/ajax').done(function(response){
+                  if (response.flag==1) {
+                    $('#masterEnqMsg').html(response.message);
+                    //$("input,select").val("");
+                    setTimeout(function(){ $(".enq-form").removeClass('formslidup'); }, 2000);
+                  } else {
+                    $('#masterEnqMsg').html(response.message);
+                  }
+                });
+                e.preventDefault();
+              });
+
+            </script>
+
+            <script type="text/javascript">
+              $(document).ready(function(){
+                  $(".formrotate").click(function(){
+                    $(".enq-form").toggleClass('formslidup');
+                    $(".formoverlay").toggleClass('active'); 
+                  });
+
+                   $(".formoverlay").click(function(){
+                    setTimeout(function() {
+                      $('.formoverlay').removeClass('active');
+                    }, 500);
+                    $(".enq-form").removeClass('formslidup');
+                  });  
+               });  
+            </script>
+
+
+
+<script type="text/javascript">
+
+  // let touchstartX = 0
+  // let touchendX = 0
+
+  // const tables = document.getElementsByTagName('table');
+
+  // for(table of tables){
+  //   if($(table).parent().hasClass("table-fluid")){
+
+  //     $(table).parent().addClass("tf2");
+
+  //     table.addEventListener('touchstart', e => {
+  //       touchstartX = e.changedTouches[0].screenX
+  //     },{ passive: true})
+
+  //     table.addEventListener('touchend', e => {
+  //       touchendX = e.changedTouches[0].screenX
+  //       handleGesture()
+  //     },{ passive: true})
+
+  //     function handleGesture(e) {
+  //       if (touchendX < touchstartX){
+  //         alert('swiped left!')
+  //       }
+  //       if (touchendX > touchstartX){
+  //         alert('swiped right!')
+  //       }
+  //     }
+  //   }
+
+  // }
+
+   let touchstartX = 0
+  let touchendX = 0
+
+  const tables = document.getElementsByTagName('table');
+
+  for(table of tables){
+
+      $(table).parent().addClass("tf2");
+
+      table.addEventListener('touchstart', e => {
+        touchstartX = e.changedTouches[0].screenX
+      },{ passive: true})
+
+      table.addEventListener('touchend', e => {
+        touchendX = e.changedTouches[0].screenX
+        handleGesture()
+      },{ passive: true})
+
+      function handleGesture(e) {
+        if (touchendX < touchstartX){
+          $("table").addClass("removeSwipe");
+        }
+        if (touchendX > touchstartX){
+          $("table").addClass("removeSwipe");
+        }
+      }
+
+  }
+
+
+  $(window).scroll(function () {
+   $(this).scrollTop() >= 50 ? $("#return-to-top").fadeIn(200) : $("#return-to-top").fadeOut(200)
+}),
+$("#return-to-top").click(function () {
+   $("body,html").animate({
+      scrollTop: 0
+   }, 500)
+})      
+
+  $(document).ready(function(){
+        var newWindowWidth = $(window).width();
+        if (newWindowWidth > 600) {
+            $('#collapseOne').addClass('show');
+        }
+        else
+        {
+            $('#collapseOne').removeClass('show');
+        }
+  });
+</script>
+<script type="text/javascript">
+    $(document).on('click', function (e) {
+      console.log($(e.target).closest('.list').length);
+      if ($(e.target).closest('.list').length === 0){
+         if ($(".innerdetail" ).hasClass("active") === true) {
+              $(".innerdetail").removeClass('active');
+          }
+    }
+  });
+</script>
+</body>
+</html>
